@@ -1,0 +1,13 @@
+### POST request to create a new patient
+POST http://localhost:5000/api/patients
+Content-Type: application/json
+
+{
+  "name": "",
+  "address": "Vadakara,Kerala,India",
+  "email": "a",
+  "dateOfBirth": "2004-04-30",
+  "gender": "MALE"
+}
+
+###
